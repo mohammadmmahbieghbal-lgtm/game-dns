@@ -8,4 +8,4 @@ This project aims to provide a simple way to configure DNS servers using Android
 
 ## Status
 
-Initial project setup.
+Android project initialized. APK build workflow enabled.
