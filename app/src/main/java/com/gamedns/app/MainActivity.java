@@ -28,7 +28,7 @@ public class MainActivity extends Activity {
     public void onCreate(Bundle b){super.onCreate(b); getWindow().setStatusBarColor(BG); getWindow().setNavigationBarColor(BG); build();}
     private int dp(int v){return (int)(v*getResources().getDisplayMetrics().density+.5f);}
     private TextView label(String s,int size,int color,boolean bold){TextView t=new TextView(this);t.setText(s);t.setTextSize(size);t.setTextColor(color);if(bold)t.setTypeface(Typeface.DEFAULT,Typeface.BOLD);return t;}
-    private LinearLayout.Layout(LinearLayout parent) { return parent; }
+    private LinearLayout layout(LinearLayout parent) { return parent; }
     private void build(){
       LinearLayout root=new LinearLayout(this);root.setOrientation(1);root.setPadding(dp(20),dp(24),dp(20),dp(22));root.setBackgroundColor(BG);
       TextView brand=label("✦  PingNova",29,Color.WHITE,true);brand.setGravity(Gravity.CENTER);root.addView(brand);
